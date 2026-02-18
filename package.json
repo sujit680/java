@@ -2,6 +2,14 @@
   "name": "testexpress",
   "version": "1.0.0",
   "description": "",
+  "homepage": "https://github.com/kothurusunny/testexpress#readme",
+  "bugs": {
+    "url": "https://github.com/kothurusunny/testexpress/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kothurusunny/testexpress.git"
+  },
   "license": "ISC",
   "author": "",
   "type": "commonjs",
